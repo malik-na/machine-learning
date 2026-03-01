@@ -1,0 +1,27 @@
+# OS / editor noise
+.DS_Store
+
+# Python caches / venv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime outputs
+logs/
+reports/
+wandb/
+
+# Generated datasets/artifacts
+data/processed/
+data/raw/dataset_metadata.json
+data/raw/english_words.txt
+data/raw/non_english_words.txt
+!data/raw/hard_negatives_non_english.txt
+
+# Generated model artifacts
+models/candidates/
+models/*.joblib
+models/*.bin
+models/registry/champion_manifest.json
+models/transformer/
